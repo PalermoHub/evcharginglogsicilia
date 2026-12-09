@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T02:32:25+00:00",
+  "generated_at": "2026-12-09T02:37:48+00:00",
   "stats": {
     "total": 3211,
     "active": 2365,
     "inactive": 846,
-    "charging": 53
+    "charging": 54
   },
   "points": [
     {
@@ -36429,8 +36429,8 @@
     },
     {
       "id_evse": "IT*ENX*E23BZ0867A*1",
-      "stato": "Non Attivo",
-      "stato_raw": "OUTOFORDER",
+      "stato": "Attivo",
+      "stato_raw": "AVAILABLE",
       "real_time": true,
       "usage_observable": true,
       "cpo": "ENEL X WAY ITALIA SRL",
@@ -42329,8 +42329,8 @@
     },
     {
       "id_evse": "IT*ENX*E24XP22T3QQJAN00190*2",
-      "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato": "Non Attivo",
+      "stato_raw": "OUTOFORDER",
       "real_time": true,
       "usage_observable": true,
       "cpo": "ENEL X WAY ITALIA SRL",
@@ -64210,7 +64210,7 @@
     {
       "id_evse": "IT*TSL*E0E3D4T",
       "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato_raw": "CHARGING",
       "real_time": true,
       "usage_observable": true,
       "cpo": "Tesla Italia Srl.",
